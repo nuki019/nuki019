@@ -1,4 +1,4 @@
-## Hi, I'm Tribbie (`nuki019`)
+## Hi, I'm Tribbie (Fanyi Wei)
 
 Undergraduate at **Harbin Institute of Technology (HIT)**, building systems, 3D vision pipelines, formal verification projects, and campus tools.
 
@@ -6,7 +6,6 @@ Undergraduate at **Harbin Institute of Technology (HIT)**, building systems, 3D 
 
 - **OceanBase 2026 Competition (`seekdb`)** — National Top 100 & 1st Place in Heilongjiang Province
 - **Open-Source Course Archive** — Contributor to [`radiant-abyss/HITCS`](https://github.com/radiant-abyss/HITCS) (7 merged PRs)
-- **Community** — Member of [`tech-cats`](https://github.com/tech-cats) (喵喵技术群 Tech-cats Lab)
 
 ### Selected Projects
 
