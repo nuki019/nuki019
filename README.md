@@ -21,7 +21,7 @@ Undergraduate at **Harbin Institute of Technology (HIT)**, building systems, 3D 
 ### GitHub Stats
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=nuki019&show_icons=true&include_all_commits=true&theme=transparent" height="165" alt="nuki019 GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=nuki019&show_icons=true&theme=transparent" height="165" alt="nuki019 GitHub Stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nuki019&layout=compact&langs_count=8&theme=transparent" height="165" alt="nuki019 Top Languages" />
 </p>
 
